@@ -1,0 +1,402 @@
+class FoodItem {
+  final int id;
+  final String title;
+  final String description;
+  final String imagePath;
+  final double price;
+  final bool addOn;
+  final String category;
+  final int cartQuantity;
+
+  FoodItem({
+    required this.id,
+    required this.title,
+    required this.description,
+    required this.imagePath,
+    required this.price,
+    required this.category,
+    required this.cartQuantity,
+    required this.addOn,
+  });
+}
+
+List<FoodItem> allFoodItems = [
+  FoodItem(
+    id: 1,
+    title: 'Margherita Pizza',
+    description:
+        'Classic Italian pizza with tomato sauce, mozzarella cheese, and basil.',
+    price: 999,
+    imagePath: 'assets/images/pizza.png',
+    category: 'Pizza',
+    cartQuantity: 0,
+    addOn: false,
+  ),
+  FoodItem(
+    id: 2,
+    title: 'Margherita Pizza',
+    description:
+        'Classic Italian pizza with tomato sauce, mozzarella cheese, and basil.',
+    price: 999,
+    imagePath: 'assets/images/pizza.png',
+    category: 'Pizza',
+    cartQuantity: 0,
+    addOn: false,
+  ),
+  FoodItem(
+    id: 3,
+    title: 'Margherita Pizza',
+    description:
+        'Classic Italian pizza with tomato sauce, mozzarella cheese, and basil.',
+    price: 999,
+    imagePath: 'assets/images/pizza.png',
+    category: 'Pizza',
+    cartQuantity: 0,
+    addOn: false,
+  ),
+  FoodItem(
+    id: 4,
+    title: 'Margherita Pizza',
+    description:
+        'Classic Italian pizza with tomato sauce, mozzarella cheese, and basil.',
+    price: 999,
+    imagePath: 'assets/images/pizza.png',
+    category: 'Pizza',
+    cartQuantity: 0,
+    addOn: false,
+  ),
+  FoodItem(
+    id: 5,
+    title: 'Margherita Pizza',
+    description:
+        'Classic Italian pizza with tomato sauce, mozzarella cheese, and basil.',
+    price: 999,
+    imagePath: 'assets/images/pizza.png',
+    category: 'Pizza',
+    cartQuantity: 0,
+    addOn: false,
+  ),
+  FoodItem(
+    id: 6,
+    title: 'Margherita Pizza',
+    description:
+        'Classic Italian pizza with tomato sauce, mozzarella cheese, and basil.',
+    price: 999,
+    imagePath: 'assets/images/pizza.png',
+    category: 'Pizza',
+    cartQuantity: 0,
+    addOn: false,
+  ),
+  FoodItem(
+    id: 7,
+    title: 'Margherita Pizza',
+    description:
+        'Classic Italian pizza with tomato sauce, mozzarella cheese, and basil.',
+    price: 999,
+    imagePath: 'assets/images/pizza.png',
+    category: 'Pizza',
+    cartQuantity: 0,
+    addOn: false,
+  ),
+  FoodItem(
+    id: 8,
+    title: 'Margherita Pizza',
+    description:
+        'Classic Italian pizza with tomato sauce, mozzarella cheese, and basil.',
+    price: 999,
+    imagePath: 'assets/images/pizza.png',
+    category: 'Pizza',
+    cartQuantity: 0,
+    addOn: false,
+  ),
+  FoodItem(
+    id: 9,
+    title: 'Cheese burger',
+    description:
+        'Juicy beef patty with cheddar cheese, lettuce, tomato, and pickles.',
+    price: 849,
+    imagePath: 'assets/images/burger.png',
+    category: 'Burgers',
+    cartQuantity: 0,
+    addOn: false,
+  ),
+  FoodItem(
+    id: 10,
+    title: 'Cheese burger',
+    description:
+        'Juicy beef patty with cheddar cheese, lettuce, tomato, and pickles.',
+    price: 849,
+    imagePath: 'assets/images/burger.png',
+    category: 'Burgers',
+    cartQuantity: 0,
+    addOn: false,
+  ),
+  FoodItem(
+    id: 11,
+    title: 'Cheese burger',
+    description:
+        'Juicy beef patty with cheddar cheese, lettuce, tomato, and pickles.',
+    price: 849,
+    imagePath: 'assets/images/burger.png',
+    category: 'Burgers',
+    cartQuantity: 0,
+    addOn: false,
+  ),
+  FoodItem(
+    id: 12,
+    title: 'Cheese burger',
+    description:
+        'Juicy beef patty with cheddar cheese, lettuce, tomato, and pickles.',
+    price: 849,
+    imagePath: 'assets/images/burger.png',
+    category: 'Burgers',
+    cartQuantity: 0,
+    addOn: false,
+  ),
+  FoodItem(
+    id: 13,
+    title: 'Cheese burger',
+    description:
+        'Juicy beef patty with cheddar cheese, lettuce, tomato, and pickles.',
+    price: 849,
+    imagePath: 'assets/images/burger.png',
+    category: 'Burgers',
+    cartQuantity: 0,
+    addOn: false,
+  ),
+  FoodItem(
+    id: 14,
+    title: 'Cheese burger',
+    description:
+        'Juicy beef patty with cheddar cheese, lettuce, tomato, and pickles.',
+    price: 849,
+    imagePath: 'assets/images/burger.png',
+    category: 'Burgers',
+    cartQuantity: 0,
+    addOn: false,
+  ),
+  FoodItem(
+    id: 15,
+    title: 'Cheese burger',
+    description:
+        'Juicy beef patty with cheddar cheese, lettuce, tomato, and pickles.',
+    price: 849,
+    imagePath: 'assets/images/burger.png',
+    category: 'Burgers',
+    cartQuantity: 0,
+    addOn: false,
+  ),
+  FoodItem(
+    id: 16,
+    title: 'Cheese burger',
+    description:
+        'Juicy beef patty with cheddar cheese, lettuce, tomato, and pickles.',
+    price: 849,
+    imagePath: 'assets/images/burger.png',
+    category: 'Burgers',
+    cartQuantity: 0,
+    addOn: false,
+  ),
+  FoodItem(
+    id: 17,
+    title: 'Chicken Wings',
+    description:
+        'Spicy and crispy chicken wings served with ranch dipping sauce.',
+    price: 1299,
+    imagePath: 'assets/images/burger.png',
+    category: 'Starters',
+    cartQuantity: 0,
+    addOn: false,
+  ),
+  FoodItem(
+    id: 18,
+    title: 'Pasta Carbonara',
+    description: 'Creamy pasta with bacon, eggs, and Parmesan cheese.',
+    price: 1179,
+    imagePath: 'assets/images/burger.png',
+    category: 'Chinese',
+    cartQuantity: 0,
+    addOn: false,
+  ),
+  FoodItem(
+    id: 19,
+    title: 'Pasta Carbonara',
+    description: 'Creamy pasta with bacon, eggs, and Parmesan cheese.',
+    price: 1179,
+    imagePath: 'assets/images/burger.png',
+    category: 'Chinese',
+    cartQuantity: 0,
+    addOn: false,
+  ),
+  FoodItem(
+    id: 20,
+    title: 'Pasta Carbonara',
+    description: 'Creamy pasta with bacon, eggs, and Parmesan cheese.',
+    price: 1179,
+    imagePath: 'assets/images/burger.png',
+    category: 'Chinese',
+    cartQuantity: 0,
+    addOn: false,
+  ),
+  FoodItem(
+    id: 21,
+    title: 'Pasta Carbonara',
+    description: 'Creamy pasta with bacon, eggs, and Parmesan cheese.',
+    price: 1179,
+    imagePath: 'assets/images/burger.png',
+    category: 'Chinese',
+    cartQuantity: 0,
+    addOn: false,
+  ),
+  FoodItem(
+    id: 22,
+    title: 'Pasta Carbonara',
+    description: 'Creamy pasta with bacon, eggs, and Parmesan cheese.',
+    price: 1179,
+    imagePath: 'assets/images/burger.png',
+    category: 'Chinese',
+    cartQuantity: 0,
+    addOn: false,
+  ),
+  FoodItem(
+    id: 23,
+    title: 'Pasta Carbonara',
+    description: 'Creamy pasta with bacon, eggs, and Parmesan cheese.',
+    price: 1179,
+    imagePath: 'assets/images/burger.png',
+    category: 'Chinese',
+    cartQuantity: 0,
+    addOn: false,
+  ),
+  FoodItem(
+    id: 24,
+    title: 'Pasta Carbonara',
+    description: 'Creamy pasta with bacon, eggs, and Parmesan cheese.',
+    price: 1179,
+    imagePath: 'assets/images/burger.png',
+    category: 'Chinese',
+    cartQuantity: 0,
+    addOn: false,
+  ),
+  FoodItem(
+    id: 25,
+    title: 'Sushi Combo',
+    description:
+        'Assorted sushi rolls including salmon, tuna, and California rolls.',
+    price: 1599,
+    imagePath: 'assets/images/burger.png',
+    category: 'Bowl',
+    cartQuantity: 0,
+    addOn: false,
+  ),
+  FoodItem(
+    id: 26,
+    title: 'Sushi Combo',
+    description:
+        'Assorted sushi rolls including salmon, tuna, and California rolls.',
+    price: 1599,
+    imagePath: 'assets/images/burger.png',
+    category: 'Hosomaki',
+    cartQuantity: 0,
+    addOn: false,
+  ),
+  FoodItem(
+    id: 27,
+    title: 'Sushi Combo',
+    description:
+        'Assorted sushi rolls including salmon, tuna, and California rolls.',
+    price: 1599,
+    imagePath: 'assets/images/burger.png',
+    category: 'Momos',
+    cartQuantity: 0,
+    addOn: false,
+  ),
+  FoodItem(
+    id: 28,
+    title: 'Sushi Combo',
+    description:
+        'Assorted sushi rolls including salmon, tuna, and California rolls.',
+    price: 1599,
+    imagePath: 'assets/images/burger.png',
+    category: 'Salad',
+    cartQuantity: 0,
+    addOn: false,
+  ),
+  FoodItem(
+    id: 29,
+    title: 'Sushi Combo',
+    description:
+        'Assorted sushi rolls including salmon, tuna, and California rolls.',
+    price: 1599,
+    imagePath: 'assets/images/burger.png',
+    category: 'Rice',
+    cartQuantity: 0,
+    addOn: false,
+  ),
+  FoodItem(
+    id: 30,
+    title: 'Sushi Combo',
+    description:
+        'Assorted sushi rolls including salmon, tuna, and California rolls.',
+    price: 1599,
+    imagePath: 'assets/images/sprite.png',
+    category: 'Drinks',
+    cartQuantity: 0,
+    addOn: false,
+  ),
+  FoodItem(
+    id: 31,
+    title: 'Sushi Combo',
+    description:
+        'Assorted sushi rolls including salmon, tuna, and California rolls.',
+    price: 1599,
+    imagePath: 'assets/images/coke.png',
+    category: 'Drinks',
+    cartQuantity: 0,
+    addOn: false,
+  ),
+  FoodItem(
+    id: 32,
+    title: 'Coca Cola',
+    description:
+        'Assorted sushi rolls including salmon, tuna, and California rolls.',
+    price: 99,
+    imagePath: 'assets/images/coke.png',
+    category: 'Drinks',
+    cartQuantity: 0,
+    addOn: true,
+  ),
+  FoodItem(
+    id: 33,
+    title: 'Sprite',
+    description:
+        'Assorted sushi rolls including salmon, tuna, and California rolls.',
+    price: 99,
+    imagePath: 'assets/images/sprite.png',
+    category: 'Drinks',
+    cartQuantity: 0,
+    addOn: true,
+  ),
+  FoodItem(
+    id: 34,
+    title: 'Mayo',
+    description:
+        'Assorted sushi rolls including salmon, tuna, and California rolls.',
+    price: 99,
+    imagePath: 'assets/images/mayo.png',
+    category: 'Sauces',
+    cartQuantity: 0,
+    addOn: true,
+  ),
+  FoodItem(
+    id: 34,
+    title: 'Chilli',
+    description:
+        'Assorted sushi rolls including salmon, tuna, and California rolls.',
+    price: 99,
+    imagePath: 'assets/images/chili.png',
+    category: 'Sauces',
+    cartQuantity: 0,
+    addOn: true,
+  ),
+];
